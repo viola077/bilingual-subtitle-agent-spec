@@ -1,0 +1,5 @@
+desktop.ini
+Thumbs.db
+.declaration-ack.json
+__pycache__/
+*.log
